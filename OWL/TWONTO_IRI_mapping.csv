@@ -1,0 +1,849 @@
+twPermaId,old_local_name,new_local_name,entity_type,label_used
+0100,0100,RPU,Class,RPU
+0101,0101,SelectiveCatalyticReductionSystem,Class,selective catalytic reduction system
+0102,0102,LightSensorElement,Class,light sensor element
+0103,0103,ConductivityAnalyzer,Class,conductivity analyzer
+0104,0104,ORPSensorElement,Class,ORP sensor element
+0105,0105,MotorizedHeavyEquipment,Class,motorized heavy equipment
+0106,0106,SumpPump,Class,sump pump
+0107,0107,SmokeDetector,Class,smoke detector
+0108,0108,PHSensorElement,Class,pH sensor element
+0109,0109,Vehicle,Class,vehicle
+0110,0110,ConductivitySensorElement,Class,conductivity sensor element
+0111,0111,PASystem,Class,PA system
+0112,0112,TippingBucket,Class,tipping bucket
+0113,0113,LightingSystem,Class,lighting system
+0114,0114,Fan,Class,fan
+0115,0115,MoistureSeparator,Class,moisture separator
+0116,0116,PressureController,Class,pressure controller
+0117,0117,UtilityPowerMeter,Class,utility power meter
+0118,0118,MotorizedVehicle,Class,motorized vehicle
+0119,0119,ElectricalJunctionBox,Class,electrical junction box
+0120,0120,BatteryTester,Class,battery tester
+0121,0121,TurbiditySensorElement,Class,turbidity sensor element
+0122,0122,CombustionAnalyzer,Class,combustion analyzer
+0123,0123,BackflowPreventerTester,Class,backflow preventer tester
+0124,0124,GantryCrane,Class,gantry crane
+0125,0125,MonorailCrane,Class,monorail crane
+0126,0126,OverheadCrane,Class,overhead crane
+0127,0127,PlumbedEmergencyEyewashOrShower,Class,plumbed emergency eyewash or shower
+0128,0128,Structure,Class,structure
+0129,0129,CathodicProtectionAnode,Class,cathodic protection anode
+0130,0130,TestInstrument,Class,Test Instrument
+0131,0131,FlowDiversionStructure,Class,flow diversion structure
+0132,0132,ChlorineEvaporator,Class,chlorine evaporator
+0133,0133,EmergencyGenerator,Class,emergency generator
+0134,0134,Calibrator,Class,calibrator
+0135,0135,Tachometer,Class,tachometer
+0136,0136,InletGate,Class,inlet gate
+0137,0137,FlowController,Class,flow controller
+0138,0138,TemperatureController,Class,temperature controller
+0139,0139,ResistanceTesterTool,Class,resistance tester tool
+0140,0140,Self-containedEmergencyEyewashOrShower,Class,self-contained emergency eyewash or shower
+0141,0141,JibCrane,Class,jib crane
+0142,0142,FireAlarmPanel,Class,fire alarm panel
+0143,0143,SignalTester,Class,signal tester
+0144,0144,TravelingScreen,Class,traveling screen
+0145,0145,SCBACylinder,Class,SCBA cylinder
+0146,0146,LimitSwitch,Class,limit switch
+0147,0147,LevelIndicator,Class,level indicator
+0148,0148,PumpDiffuser,Class,pump diffuser
+0149,0149,TrommelScreen,Class,trommel screen
+0150,0150,Tie-offAnchor,Class,tie-off anchor
+0151,0151,SCBASystemComponent,Class,SCBA System Component
+0153,0153,AccessControlledEntryPoint,Class,access controlled entry point
+0154,0154,SCBAMask,Class,SCBA mask
+0155,0155,SpeedIndicator,Class,speed indicator
+0156,0156,Non-fuelOilTank,Class,non-fuel oil tank
+0157,0157,FlowIndicator,Class,flow indicator
+0158,0158,PressureIndicator,Class,pressure indicator
+0159,0159,VehicleGateAccessControlSystem,Class,vehicle gate access control system
+0161,0161,TemperatureIndicator,Class,temperature indicator
+0162,0162,CalibrationToolOrAccessory,Class,Calibration Tool Or Accessory
+0163,0163,Asset,Class,Asset
+0164,0164,CollectionOfThings,Class,Collection of Things
+0165,0165,Event,Class,Event
+0166,0166,InformationContentEntity,Class,Information Content Entity
+0167,0167,Process,Class,Process
+0168,0168,Organization,Class,Organization
+0169,0169,Property,Class,Property
+0170,0170,Material,Class,Material
+0171,0171,AssetCoveredByBuildingCode,Class,Asset Covered by Building Code
+0172,0172,Space,Class,Space
+0173,0173,DiscreteAsset,Class,Discrete Asset
+0174,0174,System,Class,System
+0175,0175,PrimaryFlowmeter,Class,primary flowmeter
+0176,0176,PrimaryInstrumentation,Class,Primary Instrumentation
+0178,0178,SystemFunctionalBlock,Class,System Functional Block
+0180,0180,DetectionPond,Class,detection pond
+0181,0181,BASController,Class,BAS controller
+0182,0182,BASPanel,Class,BAS panel
+0183,0183,CompilationOfContentOnActivitySpecification,Class,compilation of content on activity specification
+0184,0184,CSA-B149-6MembraneGasholder,Class,CSA-B149-6 membrane gasholder
+0185,0185,DCPowerSupply,Class,DC power supply
+0186,0186,Receptacle,Class,receptacle
+0187,0187,ValveChamber,Class,valve chamber
+0188,0188,HVACSystemComponent,Class,HVAC System Component
+0189,0189,HVInsulatedBlanket,Class,HV insulated blanket
+0190,0190,ElectricalPanel600V,Class,600V electrical panel
+0191,0191,MediumVoltageElectricalPanel,Class,medium voltage electrical panel
+0192,0192,NEMAEXPL,Class+NamedIndividual,NEMA EXPL
+0193,0193,NEMAHAZ,Class+NamedIndividual,NEMA HAZ
+0194,0194,NEMAEnclosureType,Class,NEMA enclosure type
+0195,0195,ORPAnalyzer,Class,ORP analyzer
+0196,0196,OntarioProvincialRegulation,Class,Ontario provincial regulation
+0197,0197,PASpeaker,Class,PA speaker
+0198,0198,PHAnalyzer,Class,PH analyzer
+0199,0199,PLC,Class,PLC
+0200,0200,SewerInlet,Class,sewer inlet
+0201,0201,PPE,Class,PPE
+0202,0202,RPUPanel,Class,RPU panel
+0203,0203,SCBASystem,Class,SCBA system
+0204,0204,UPS,Class,UPS
+0205,0205,UVAirDisinfectionUnit,Class,UV air disinfection unit
+0206,0206,UVDisinfectionAssembly,Class,UV disinfection assembly
+0207,0207,UVDisinfectionBank,Class,UV disinfection bank
+0208,0208,VFD,Class,VFD
+0209,0209,APortionOfMaterialAsset,Class,a portion of material asset
+0210,0210,APowerDesc,Class,a power desc
+0211,0211,APressureDesc,Class,a pressure desc
+0212,0212,ATemperatureDesc,Class,a temperature desc
+0213,0213,AVoltageDesc,Class,a voltage desc
+0214,0214,AVolumetricCapacityDesc,Class,a volumetric capacity desc
+0215,0215,AbovegroundFuelOilTank,Class,aboveground fuel oil tank
+0216,0216,AbovegroundFuelTankTemp,Class,aboveground fuel tank temp
+0217,0217,AccessControlBarrier,Class,access control barrier
+0218,0218,Actuator,Class,actuator
+0219,0219,AerationGasDiffuserHead,Class,aeration gas diffuser head
+0220,0220,AerationTank,Class,aeration tank
+0221,0221,AirConditioner,Class,air conditioner
+0222,0222,Damper,Class,damper
+0223,0223,AirDryer,Class,air dryer
+0224,0224,AirDuctSegment,Class,air duct segment
+0225,0225,AirExchangeUnit,Class,air exchange unit
+0226,0226,AirFilterUnit,Class,air filter unit
+0227,0227,AirHandlerUnit,Class,air handler unit
+0228,0228,AirScrubber,Class,air scrubber
+0229,0229,AirSeparator,Class,air separator
+0230,0230,AirSilencer,Class,air silencer
+0231,0231,AlarmDevice,Class,alarm device
+0232,0232,AmbientVapourizer,Class,ambient vapourizer
+0233,0233,AmmoniaAnalyzer,Class,ammonia analyzer
+0234,0234,AlarmAnnunciatorPanel,Class,alarm annunciator panel
+0235,0235,Arc-flashSuit,Class,arc-flash suit
+0236,0236,AshLagoon,Class,ash lagoon
+0237,0237,AssetSpecification,Class,asset specification
+0238,0238,AssetManufacturer,Class,asset manufacturer
+0239,0239,AssetOperationState,Class,asset operation state
+0240,0240,AssetOwner,Class,asset owner
+0241,0241,AssetPhysicalStatus,Class,asset physical status
+0242,0242,AutoSampler,Class,auto sampler
+0243,0243,Defibrillator,Class,defibrillator
+0244,0244,BackflowPreventer,Class,backflow preventer
+0245,0245,BarScreen,Class,bar screen
+0246,0246,Battery,Class,battery
+0247,0247,BatteryCharger,Class,battery charger
+0248,0248,Bearing,Class,bearing
+0249,0249,BeingAPartOf,Class,being a part of
+0250,0250,BeltConveyor,Class,belt conveyor
+0251,0251,Berm,Class,berm
+0252,0252,Biogas,Class,biogas
+0253,0253,Bioreactor,Class,bioreactor
+0254,0254,Bioswale,Class,bioswale
+0255,0255,Blower,Class,blower
+0256,0256,Boat,Class,boat
+0257,0257,BodyMaterial,Class,body material
+0258,0258,Boiler,Class,boiler
+0259,0259,BoilerFitting,Class,Boiler Fitting
+0260,0260,BoilerHeatingSurfaceArea,Class,boiler heating surface area
+0261,0261,Breaker,Class,breaker
+0262,0262,Bridge,Class,bridge
+0263,0263,Building,Class,building
+0264,0264,IndustrialHygieneAsset,Class,Industrial Hygiene Asset
+0265,0265,Burner,Class,burner
+0266,0266,CableSegment,Class,cable segment
+0267,0267,Capacitor,Class,capacitor
+0268,0268,CapitalProject,Class,capital project
+0269,0269,CargoVan,Class,cargo van
+0270,0270,CatchBasin,Class,catch basin
+0271,0271,CategoryGBoilerFitting,Class,category G boiler fitting
+0272,0272,Centrifuge,Class,centrifuge
+0273,0273,ChainAndFlightCollector,Class,chain and flight collector
+0274,0274,Gate,Class,gate
+0275,0275,ChannelSegment,Class,channel segment
+0276,0276,CheckValve,Class,check valve
+0277,0277,ChemicalContactTank,Class,chemical contact tank
+0278,0278,ChemicalDosingSystem,Class,chemical dosing system
+0279,0279,ChemicalFeeder,Class,chemical feeder
+0280,0280,ChemicalOrConcentrationAnalyzer,Class,Chemical or Concentration Analyzer
+0281,0281,ChemicalOrConcentrationSensorElement,Class,Chemical or Concentration Sensor Element
+0282,0282,ChemicalStorageTank,Class,chemical storage tank
+0283,0283,ChemicalSuit,Class,chemical suit
+0284,0284,Chiller,Class,chiller
+0285,0285,ChloraminationAnalyzer,Class,chloramination analyzer
+0286,0286,Chlorinator,Class,chlorinator
+0287,0287,ChlorineAnalyzer,Class,chlorine analyzer
+0288,0288,ChlorineDisinfectionTank,Class,chlorine disinfection tank
+0289,0289,CityBy-law,Class,city by-law
+0290,0290,Clarifier,Class,clarifier
+0291,0291,Classifier,Class,classifier
+0292,0292,Coagulation-flocculationTank,Class,coagulation-flocculation tank
+0293,0293,CoagulationTank,Class,coagulation tank
+0294,0294,CollectionOfAssets,Class,Collection of Assets
+0295,0295,CollectorMechanism,Class,collector mechanism
+0296,0296,CombustibleMaterial,Class,combustible material
+0297,0297,CommonBoilerMedium,Class,common boiler medium
+0298,0298,Communication,Class,communication
+0299,0299,CommunicationOrNetworkingEquipment,Class,Communication or Networking Equipment
+0300,0300,Compactor,Class,compactor
+0301,0301,Compressor,Class,compressor
+0302,0302,Computer,Class,computer
+0303,0303,CondensateTrap,Class,condensate trap
+0304,0304,Condenser,Class,condenser
+0305,0305,ConductivitySensing,Class,conductivity sensing
+0306,0306,Containing,Class,containing
+0307,0307,ContentCompilation,Class,content compilation
+0308,0308,ContentSubject,Class,content subject
+0309,0309,ContentSummary,Class,content summary
+0310,0310,ControlLoop,Class,control loop
+0311,0311,DoorAccessControlSystem,Class,door access control system
+0312,0312,Conveyor,Class,conveyor
+0313,0313,CoolingTower,Class,cooling tower
+0314,0314,CorporatePolicy,Class,corporate policy
+0315,0315,CorrectiveWork,Class,corrective work
+0316,0316,ParticleCounter,Class,particle counter
+0317,0317,Crane,Class,crane
+0318,0318,Culvert,Class,culvert
+0319,0319,CycloneClassifier,Class,cyclone classifier
+0320,0320,DamperActuator,Class,damper actuator
+0321,0321,DataLogger,Class,data logger
+0322,0322,DataRecord,Class,data record
+0323,0323,DavitCrane,Class,davit crane
+0324,0324,EmergencyEyewashOrShower,Class,emergency eyewash or shower
+0325,0325,RWAndTRWPump,Class,RW and TRW pump
+0326,0326,E-stop,Class,E-stop
+0327,0327,TSSABoiler,Class,TSSA Boiler
+0328,0328,DefinedState,Class,Defined State
+0329,0329,Dehumidifier,Class,dehumidifier
+0330,0330,DensitySensing,Class,density sensing
+0331,0331,Description,Class,description
+0332,0332,DetentionTank,Class,detention tank
+0333,0333,Diesel,Class,diesel
+0334,0334,DigesterGas,Class,digester gas
+0335,0335,DigesterTank,Class,digester tank
+0336,0336,DiscretePieceOfWorkSpecification,Class,discrete piece of work specification
+0337,0337,DiscreteUnitOfTreatmentFilter,Class,discrete unit of treatment filter
+0338,0338,DiscreteUnitOfWork,Class,discrete unit of work
+0339,0339,DisplayOrMonitor,Class,display or monitor
+0340,0340,DissolvedOxygenAnalyzer,Class,dissolved oxygen analyzer
+0342,0342,DistributionSystem,Class,Distribution System
+0343,0343,DocumentContent,Class,document content
+0344,0344,DollyOrHandTruck,Class,dolly or hand truck
+0345,0345,Door,Class,door
+0346,0346,DosingPump,Class,dosing pump
+0347,0347,Drain,Class,drain
+0348,0348,DriveMechanism,Class,drive mechanism
+0349,0349,Driving,Class,driving
+0350,0350,DustCollector,Class,dust collector
+0351,0351,"Injector,Ejector,OrEductor",Class,"injector, ejector, or eductor"
+0352,0352,ElectricalConduitSection,Class,electrical conduit section
+0353,0353,ElectricalCurrentSensing,Class,electrical current sensing
+0354,0354,ElectricalDistributionSystemComponent,Class,Electrical Distribution System Component
+0355,0355,ElectricalDuctBankSection,Class,electrical duct bank section
+0356,0356,ElectricalDistributionPanel,Class,electrical distribution panel
+0357,0357,ElectricalPowerSensing,Class,electrical power sensing
+0358,0358,FixedElectricalMeter,Class,fixed electrical meter
+0359,0359,ElectrostaticPrecipitator,Class,electrostatic precipitator
+0360,0360,ElectricalResistanceSensing,Class,electrical resistance sensing
+0361,0361,ElevatedWaterTank,Class,elevated water tank
+0362,0362,Elevator,Class,elevator
+0363,0363,EmergencyEyewash,Class,emergency eyewash
+0364,0364,EmergencyEyewashAndShower,Class,emergency eyewash and shower
+0365,0365,EmergencyPowerSystem,Class,emergency power system
+0366,0366,EmergencyShower,Class,emergency shower
+0367,0367,EmergencyWork,Class,emergency work
+0368,0368,EnergyRecoveryWheel,Class,energy recovery wheel
+0369,0369,Engine,Class,engine
+0370,0370,EnvironmentalHazard,Class,Environmental Hazard
+0371,0371,Chamber,Class,chamber
+0372,0372,EquipmentLocalPanel,Class,equipment local panel
+0373,0373,EquipmentTrailer,Class,equipment trailer
+0374,0374,HVACEvaporator,Class,HVAC evaporator
+0375,0375,ExhaustStack,Class,exhaust stack
+0376,0376,ExpansionJoint,Class,expansion joint
+0377,0377,ExpansionTank,Class,expansion tank
+0378,0378,EyewashBottle,Class,eyewash bottle
+0380,0380,InterlockDevice,Class,interlock device
+0381,0381,FallProtectionSystemSupportStructure,Class,fall protection system support structure
+0382,0382,FallArrestHarness,Class,fall arrest harness
+0383,0383,FallArrestLanyard,Class,fall arrest lanyard
+0384,0384,FallArrestRopeGrab,Class,fall arrest rope grab
+0385,0385,FallArrestSystem,Class,fall arrest system
+0386,0386,FallProtectionDescendingDevice,Class,fall protection descending device
+0387,0387,FallProtectionSystemComponent,Class,Fall Protection System Component
+0388,0388,FallRestraintSystem,Class,fall restraint system
+0389,0389,FallRestrictingSystem,Class,fall restricting system
+0390,0390,CanadianFederalRegulation,Class,Canadian federal regulation
+0391,0391,InterlockSystem,Class,interlock system
+0392,0392,FigureContent,Class,figure content
+0393,0393,FilterSweepArm,Class,filter sweep arm
+0394,0394,FiltrationTank,Class,filtration tank
+0396,0396,FireHose,Class,fire hose
+0397,0397,FireProtectionSprinkler,Class,fire protection sprinkler
+0398,0398,FireRatedDoor,Class,fire rated door
+0399,0399,FirstAidEquipmentOrComponent,Class,First Aid Equipment Or Component
+0400,0400,FirstAidKit,Class,first aid kit
+0401,0401,First-aidRoomEquipment,Class,first-aid room equipment
+0402,0402,FirstAidStationEquipment,Class,first aid station equipment
+0403,0403,PipeFitting,Class,Pipe Fitting
+0404,0404,FixedGasDetector,Class,fixed gas detector
+0405,0405,FixedLadder,Class,fixed ladder
+0406,0406,FlameArrester,Class,flame arrester
+0407,0407,FlameSensor,Class,flame sensor
+0408,0408,FlotationTank,Class,flotation tank
+0409,0409,FlocculationTank,Class,flocculation tank
+0410,0410,FlowCalibrator,Class,flow calibrator
+0411,0411,FlowSensorElement,Class,flow sensor element
+0412,0412,FlowSwitch,Class,flow switch
+0413,0413,Flowmeter,Class,flowmeter
+0414,0414,FluorideAnalyzer,Class,fluoride analyzer
+0415,0415,Forklift,Class,forklift
+0416,0416,Foundation,Class,foundation
+0417,0417,Fuel,Class,fuel
+0418,0418,FuelBurningHeater,Class,fuel burning heater
+0419,0419,FuelOil,Class,fuel oil
+0420,0420,FuelOilAppliance,Class,fuel oil appliance
+0421,0421,FuelOilTank,Class,fuel oil tank
+0422,0422,FuelPipingSystem,Class,fuel piping system
+0423,0423,FuelTank,Class,fuel tank
+0424,0424,Function,Class,Function
+0426,0426,Furnace,Class,furnace
+0427,0427,Fuse,Class,fuse
+0428,0428,FusiblePlug,Class,fusible plug
+0429,0429,GasAppliance,Class,gas appliance
+0430,0430,GasCollector,Class,gas collector
+0431,0431,GasDetectorCalibrator,Class,gas detector calibrator
+0432,0432,GasDiffuserHead,Class,gas diffuser head
+0433,0433,GaseousMaterial,Class,gaseous material
+0434,0434,Gasoline,Class,gasoline
+0435,0435,GasolineTank,Class,gasoline tank
+0436,0436,Gearbox,Class,gearbox
+0437,0437,Generator,Class,generator
+0438,0438,GeneratorTrailer,Class,generator trailer
+0439,0439,GolfCartOrUtilityTaskVehicle,Class,golf cart or utility task vehicle
+0440,0440,GovernmentRegulation,Class,government regulation
+0441,0441,GranularMaterial,Class,granular material
+0442,0442,GravitySewerSegment,Class,gravity sewer segment
+0443,0443,GreaseGun,Class,grease gun
+0444,0444,GrinderOrComminutor,Class,grinder or comminutor
+0445,0445,GroundFaultTester,Class,ground fault tester
+0446,0446,Grounds,Class,grounds
+0447,0447,GroundsOrBuildingServiceEquipment,Class,Grounds or Building Service Equipment
+0448,0448,Guideline,Class,guideline
+0449,0449,ManualSwitch,Class,manual switch
+0450,0450,HavingAPart,Class,having a part
+0451,0451,HavingProcessMedium,Class,having process medium
+0452,0452,Hazard,Class,Hazard
+0453,0453,HealthAndSafetyHazard,Class,Health and Safety Hazard
+0454,0454,HeatExchanger,Class,heat exchanger
+0455,0455,HeatTraceHeatingElement,Class,heat trace heating element
+0456,0456,SpaceHeater,Class,space heater
+0457,0457,HeatingBoiler,Class,heating boiler
+0458,0458,HeatingCoil,Class,heating coil
+0459,0459,HeavyMetalAnalyzer,Class,heavy metal analyzer
+0460,0460,Hoist,Class,hoist
+0461,0461,Hopper,Class,hopper
+0462,0462,HorizontalLifeline,Class,horizontal lifeline
+0463,0463,Hose,Class,hose
+0464,0464,HotStick,Class,hot stick
+0465,0465,HotWaterHeater,Class,hot water heater
+0466,0466,HotWorkEquipment,Class,hot work equipment
+0467,0467,Humidifier,Class,humidifier
+0468,0468,HumiditySensor,Class,humidity sensor
+0469,0469,Hydrant,Class,hydrant
+0470,0470,HydrantSystem,Class,hydrant system
+0471,0471,HydraulicPowerPack,Class,hydraulic power pack
+0472,0472,HydraulicSystem,Class,hydraulic system
+0473,0473,Incinerator,Class,incinerator
+0474,0474,InfiltrationTrenchSegment,Class,infiltration trench segment
+0475,0475,InformationReception,Class,information reception
+0476,0476,InformationTransmission,Class,information transmission
+0477,0477,InformativeResource,Class,informative resource
+0478,0478,InfraredCamera,Class,infrared camera
+0480,0480,InstrumentAirOrPneumaticControlPanel,Class,instrument air or pneumatic control panel
+0482,0482,InstrumentGaugeOrIndicator,Class,Instrument Gauge Or Indicator
+0483,0483,SensorElement,Class,Sensor Element
+0484,0484,InstrumentWithATransmitter,Class,instrument with a transmitter
+0485,0485,InterceptorSegment,Class,interceptor segment
+0486,0486,IntercomStation,Class,intercom station
+0487,0487,Interpretation,Class,interpretation
+0488,0488,InvestigativeWork,Class,investigative work
+0489,0489,Jointer,Class,jointer
+0490,0490,Junction,Class,Junction
+0491,0491,MaterialHandlingAsset,Class,Material Handling Asset
+0492,0492,Kerosene,Class,kerosene
+0493,0493,Ladder,Class,ladder
+0494,0494,LandfillGas,Class,landfill gas
+0496,0496,Lathe,Class,lathe
+0497,0497,LawnMower,Class,lawn mower
+0498,0498,Legislation,Class,legislation
+0499,0499,LevelSensing,Class,level sensing
+0500,0500,LevelSensorElement,Class,level sensor element
+0501,0501,LevelSwitch,Class,level switch
+0502,0502,LevelTransmitter,Class,level transmitter
+0503,0503,Lifeline,Class,lifeline
+0504,0504,LiftTruckOrPalletJack,Class,lift truck or pallet jack
+0505,0505,LiftingDeviceOrLiftingDeviceComponent,Class,Lifting Device Or Lifting Device Component
+0506,0506,LightSensing,Class,light sensing
+0507,0507,ElectricalPanel120V240V,Class,120V/240V electrical panel
+0508,0508,Line,Class,Line
+0509,0509,OHSARegulatedAsset,Class,OHSA Regulated Asset
+0510,0510,LinearFunctionStructure,Class,Linear Function Structure
+0511,0511,TSSARegulatedAsset,Class,TSSA Regulated Asset
+0512,0512,Liquid,Class,liquid
+0513,0513,LiveVoltageTesterTool,Class,live voltage tester tool
+0514,0514,LoadBearing,Class,load bearing
+0515,0515,LoadBreakDisconnectSwitch,Class,load break disconnect switch
+0516,0516,MachineComponent,Class,Machine Component
+0517,0517,EmergencyPowerManagementAsset,Class,Emergency Power Management Asset
+0518,0518,ManLift,Class,man lift
+0519,0519,Manhole,Class,manhole
+0520,0520,MassSpectrometer,Class,mass spectrometer
+0521,0521,MaxHoldingCapacity,Class,max holding capacity
+0522,0522,MaxInputVoltage,Class,max input voltage
+0523,0523,MaxMediumTemperature,Class,max medium temperature
+0524,0524,MaxOperatingPressure,Class,max operating pressure
+0525,0525,MeasureOfArea,Class,measure of area
+0526,0526,MeasureOfCurrentFlow,Class,measure of current flow
+0527,0527,MeasureOfMass,Class,measure of mass
+0528,0528,MeasureOfMassFlow,Class,measure of mass flow
+0529,0529,MeasureOfPowerLevel,Class,measure of power level
+0530,0530,MeasureOfPressure,Class,measure of pressure
+0531,0531,MeasureOfProperty,Class,Measure of Property
+0532,0532,MeasureOfRotationalSpeed,Class,measure of rotational speed
+0533,0533,MeasureOfSpeed,Class,measure of speed
+0534,0534,MeasureOfTemperature,Class,measure of temperature
+0535,0535,MeasureOfVoltageLevel,Class,measure of voltage level
+0536,0536,MeasureOfVolume,Class,measure of volume
+0537,0537,Measurement,Class,measurement
+0538,0538,Instrumentation,Class,Instrumentation
+0539,0539,MemberOfADefinedCategory,Class,Member of a Defined Category
+0540,0540,MembraneBioreactor,Class,membrane bioreactor
+0541,0541,MillingMachine,Class,milling machine
+0542,0542,MinInputVoltage,Class,min input voltage
+0543,0543,Mixer,Class,mixer
+0544,0544,MobileRadio,Class,mobile radio
+0545,0545,ModularTrailerOffice,Class,modular trailer office
+0546,0546,MotionSensorElement,Class,motion sensor element
+0547,0547,Motor,Class,motor
+0548,0548,MotorStarter,Class,motor starter
+0549,0549,Multimeter,Class,multimeter
+0550,0550,NaturalGas,Class,natural gas
+0551,0551,NetworkPanel,Class,network panel
+0552,0552,NetworkRouter,Class,network router
+0553,0553,NetworkSwitch,Class,network switch
+0554,0554,NetworkTerminationPanel,Class,network termination panel
+0555,0555,NitrateOrNitriteAnalyzer,Class,nitrate or nitrite analyzer
+0556,0556,NominalInputVoltage,Class,nominal input voltage
+0557,0557,NoteTaking,Class,note taking
+0558,0558,Observation,Class,observation
+0559,0559,Occupying,Class,occupying
+0560,0560,OilGritSeparator,Class,oil grit separator
+0562,0562,HMI,Class,HMI
+0563,0563,OrthophosphateAnalyzer,Class,orthophosphate analyzer
+0564,0564,Outfall,Class,outfall
+0565,0565,OzoneAnalyzer,Class,ozone analyzer
+0566,0566,OzoneGenerator,Class,ozone generator
+0567,0567,PackageOfDiscreteWork,Class,package of discrete work
+0568,0568,ParagraphContent,Class,paragraph content
+0569,0569,BuildingOrStructuralComponent,Class,Building or Structural Component
+0570,0570,PassengerVehicle,Class,passenger vehicle
+0571,0571,Pelletizer,Class,pelletizer
+0572,0572,PersonalFloatationDevice,Class,personal floatation device
+0573,0573,PhosphateAnalyzer,Class,phosphate analyzer
+0574,0574,PhysicalSecuritySystemComponent,Class,Physical Security System Component
+0575,0575,PickupTruck,Class,pickup truck
+0576,0576,PieceOfContent,Class,piece of content
+0577,0577,PieceOfFurniture,Class,Piece Of Furniture
+0579,0579,PipeManifold,Class,pipe manifold
+0580,0580,PipeSegment,Class,pipe segment
+0581,0581,Pipette,Class,pipette
+0582,0582,PipingEndCap,Class,piping end cap
+0583,0583,PipingSystem,Class,piping system
+0584,0584,PipingSystemComponent,Class,Piping System Component
+0585,0585,Planer,Class,planer
+0586,0586,Plumbing,Class,plumbing
+0587,0587,PneumaticControlSystem,Class,pneumatic control system
+0588,0588,PolymerPreparationSystemUnit,Class,polymer preparation system unit
+0589,0589,Pond,Class,pond
+0590,0590,PortableChlorineAnalyzer,Class,portable chlorine analyzer
+0591,0591,PortableCompressedGasCylinder,Class,portable compressed gas cylinder
+0592,0592,PortableGasDetector,Class,portable gas detector
+0593,0593,PortableGroundingCable,Class,portable grounding cable
+0594,0594,PortableLadder,Class,portable ladder
+0595,0595,PortableVibrationAnalyzer,Class,portable vibration analyzer
+0596,0596,PortionOfGranularFilterMedium,Class,portion of granular filter medium
+0597,0597,PositionSensing,Class,position sensing
+0598,0598,PositionSwitch,Class,position switch
+0599,0599,PositionTransmitter,Class,position transmitter
+0600,0600,PowerBoiler,Class,power boiler
+0601,0601,PowerDisconnectSwitch,Class,power disconnect switch
+0602,0602,PowerWasher,Class,power washer
+0603,0603,PressureCalibrator,Class,pressure calibrator
+0604,0604,PressureReliefDevice,Class,pressure relief device
+0605,0605,PressureReliefValve,Class,pressure relief valve
+0606,0606,PressureSensing,Class,pressure sensing
+0607,0607,PressureSensorElement,Class,pressure sensor element
+0608,0608,PressureSwitch,Class,pressure switch
+0609,0609,PressureTransmitter,Class,pressure transmitter
+0610,0610,PressureVessel,Class,pressure vessel
+0611,0611,PressurizedPipingSystem,Class,pressurized piping system
+0612,0612,PressurizedSewerSegment,Class,pressurized sewer segment
+0613,0613,PreventiveWork,Class,preventive work
+0614,0614,LineWithBranches,Class,Line with Branches
+0615,0615,ECA-AirRegulatedAsset,Class,ECA - Air Regulated Asset
+0616,0616,ProcessControlPanel,Class,process control panel
+0617,0617,ProcessController,Class,process controller
+0618,0618,ProcessPipeSegment,Class,process pipe segment
+0619,0619,Processing,Class,processing
+0620,0620,ProgrammableController,Class,programmable controller
+0621,0621,Project,Class,project
+0622,0622,Propane,Class,propane
+0623,0623,ProtectionRelay,Class,protection relay
+0624,0624,Publisher,Class,publisher
+0625,0625,EmergencyPullStation,Class,emergency pull station
+0626,0626,PulsationDampener,Class,pulsation dampener
+0627,0627,Pump,Class,pump
+0629,0629,PumpingSurgeSuppressionTank,Class,pumping surge suppression tank
+0630,0630,Qualification,Class,Qualification
+0631,0631,Quality,Class,Quality
+0632,0632,Quencher,Class,quencher
+0633,0633,RadialArmDrill,Class,radial arm drill
+0634,0634,RatedPowerOutput,Class,rated power output
+0635,0635,TreatmentProcessReactor,Class,Treatment Process Reactor
+0636,0636,Rectifier,Class,rectifier
+0637,0637,RefrigeratedStorage,Class,refrigerated storage
+0638,0638,RelationalState,Class,Relational State
+0639,0639,ReliefValve,Class,relief valve
+0640,0640,ReplaceableAirFilter,Class,replaceable air filter
+0641,0641,ReplaceableOilOrFuelFilter,Class,replaceable oil or fuel filter
+0642,0642,Requirement,Class,requirement
+0643,0643,ReservoirTank,Class,reservoir tank
+0644,0644,Revision,Class,revision
+0645,0645,RoadSegment,Class,road segment
+0646,0646,RollUpDoor,Class,roll up door
+0647,0647,Roof,Class,roof
+0648,0648,RotatingCollector,Class,rotating collector
+0649,0649,ElectricalGloves,Class,electrical gloves
+0650,0650,RubberInsulatingSleeves,Class,rubber insulating sleeves
+0651,0651,RuptureDisc,Class,rupture disc
+0652,0652,SafetyOrHazardManagementEquipment,Class,Safety Or Hazard Management Equipment
+0653,0653,SafetyReliefValve,Class,safety relief valve
+0654,0654,SafetyValve,Class,safety valve
+0655,0655,SamplingPoint,Class,sampling point
+0656,0656,SamplingPump,Class,sampling pump
+0657,0657,SamplingSink,Class,sampling sink
+0658,0658,Sandblaster,Class,sandblaster
+0659,0659,Scaffolding,Class,scaffolding
+0660,0660,ScreeningUnit,Class,screening unit
+0661,0661,ScrewClassifier,Class,screw classifier
+0662,0662,ScrewConveyor,Class,screw conveyor
+0663,0663,ScrewPress,Class,screw press
+0664,0664,SealOrGasket,Class,seal or gasket
+0665,0665,SectionContent,Class,section content
+0666,0666,SecurityCamera,Class,security camera
+0667,0667,SecurityMotionSensor,Class,security motion sensor
+0668,0668,SecuritySystem,Class,security system
+0669,0669,Pipe-mountedSedimentTrap,Class,pipe-mounted sediment trap
+0670,0670,SedimentationTank,Class,sedimentation tank
+0672,0672,Self-retractingLifeline,Class,self-retracting lifeline
+0673,0673,Semi-solid,Class,semi-solid
+0674,0674,Sensing,Class,sensing
+0675,0675,ServerAppliance,Class,server appliance
+0676,0676,SewerSegment,Class,sewer segment
+0677,0677,SewerServiceConnection,Class,sewer service connection
+0678,0678,SimpleLine,Class,Simple Line
+0679,0679,ECA-SewageRegulatedAsset,Class,ECA - Sewage Regulated Asset
+0680,0680,SituatedWithin,Class,situated within
+0681,0681,SludgeDensityMeter,Class,sludge density meter
+0682,0682,Sludge,Class,sludge
+0683,0683,SludgeBlanketAnalyzer,Class,sludge blanket analyzer
+0684,0684,RotaryDrumThickener,Class,rotary drum thickener
+0685,0685,SolenoidValve,Class,solenoid valve
+0686,0686,Solid,Class,solid
+0687,0687,SpecificationDescription,Class,specification description
+0688,0688,SpeedSensing,Class,speed sensing
+0689,0689,SpeedSwitch,Class,speed switch
+0690,0690,SpillKit,Class,spill kit
+0691,0691,Sprinkler,Class,sprinkler
+0692,0692,LandlineTelephone,Class,landline telephone
+0693,0693,MachineTool,Class,Machine Tool
+0694,0694,Steam,Class+NamedIndividual,steam
+0695,0695,MobileStillOrVideoCamera,Class,mobile still or video camera
+0696,0696,StorageCabinet,Class,storage cabinet
+0697,0697,StorageTank,Class,storage tank
+0698,0698,StormServiceConnection,Class,storm service connection
+0699,0699,Strainer,Class,strainer
+0701,0701,StructuralTankPartOfAsset,Class,structural tank part of asset
+0702,0702,StructuralWall,Class,structural wall
+0703,0703,Substation,Class,substation
+0704,0704,SubsystemOfADiscreteAsset,Class,Subsystem of a Discrete Asset
+0705,0705,SulphonationSystem,Class,sulphonation system
+0706,0706,VoltageSurgeSuppressor,Class,voltage surge suppressor
+0707,0707,ECA-WSERRegulatedAsset,Class,ECA - WSER Regulated Asset
+0708,0708,SystemProcessControl,Class,system process control
+0709,0709,SystemTrain,Class,System Train
+0710,0710,DWQMSCELAsset,Class,DWQMS CEL Asset
+0711,0711,TableContent,Class,table content
+0712,0712,TableSaw,Class,table saw
+0713,0713,ComponentOfInterlockSystem,Class,Component of Interlock System
+0714,0714,TechnicalStandard,Class,technical standard
+0715,0715,TelephoneSystem,Class,telephone system
+0716,0716,TemperatureSensing,Class,temperature sensing
+0717,0717,TemperatureSensorElement,Class,temperature sensor element
+0718,0718,TemperatureSwitch,Class,temperature switch
+0719,0719,TemperatureTransmitter,Class,temperature transmitter
+0720,0720,TestTool,Class,Test Tool
+0721,0721,MaximumAllowableWorkingPressure,Class,Maximum Allowable Working Pressure
+0722,0722,MaximumAllowableWorkingTemperature,Class,Maximum Allowable Working Temperature
+0723,0723,TheMaxInputVoltageDesc,Class,the max input voltage desc
+0724,0724,TheMinInputVoltageDesc,Class,the min input voltage desc
+0725,0725,TheNominalOutputPower,Class,the nominal output power
+0726,0726,TheSubstanceInContainment,Class,the substance in containment
+0727,0727,TheVolumetricCapacityDesc,Class,the volumetric capacity desc
+0728,0728,ThermalOil,Class+NamedIndividual,thermal oil
+0729,0729,ThermostatOrZoneControllerUnit,Class,thermostat or zone controller unit
+0730,0730,Tool,Class,Tool
+0731,0731,ToolKit,Class,tool kit
+0732,0732,TorqueSensing,Class,torque sensing
+0733,0733,TorqueSwitch,Class,torque switch
+0734,0734,TotalDissolvedSolidsAnalyzer,Class,total dissolved solids analyzer
+0735,0735,TotalSuspendedSolidsAnalyzer,Class,total suspended solids analyzer
+0736,0736,Trailer,Class,trailer
+0737,0737,TransferSwitch,Class,transfer switch
+0738,0738,Transformer,Class,transformer
+0740,0740,TrapPrimingDevice,Class,trap priming device
+0741,0741,TravellingBridgeCollector,Class,travelling bridge collector
+0742,0742,TreatmentProcess,Class,treatment process
+0743,0743,TruckLoadingDock,Class,truck loading dock
+0744,0744,Tunnel,Class,tunnel
+0745,0745,TurbidityAnalyzer,Class,turbidity analyzer
+0746,0746,TurbiditySensing,Class,turbidity sensing
+0747,0747,UltravioletAnalyzer,Class,ultraviolet analyzer
+0748,0748,UndergroundFuelOilTank,Class,underground fuel oil tank
+0749,0749,UndergroundFuelTank,Class,underground fuel tank
+0750,0750,UnitOfArea,Class,unit of area
+0751,0751,UnitOfElectricalCurrent,Class,unit of electrical current
+0752,0752,UnitOfMass,Class,unit of mass
+0753,0753,UnitOfMeasure,Class,unit of measure
+0754,0754,UnitOfPower,Class,unit of power
+0755,0755,UnitOfPressure,Class,unit of pressure
+0756,0756,UnitOfTemperature,Class,unit of temperature
+0757,0757,UnitOfVoltage,Class,unit of voltage
+0758,0758,UnitOfVolume,Class,unit of volume
+0759,0759,UtilityTrailer,Class,utility trailer
+0760,0760,VacuumCleaner,Class,vacuum cleaner
+0761,0761,Valve,Class,valve
+0762,0762,ValveActuator,Class,valve actuator
+0763,0763,FireExtinguisher,Class,fire extinguisher
+0764,0764,VariableAirVolumeUnit,Class,variable air volume unit
+0765,0765,VariableSpeedDrive,Class,variable speed drive
+0766,0766,VentilationSystem,Class,ventilation system
+0767,0767,VerticalLifeline,Class,vertical lifeline
+0768,0768,VibrationAnalyzer,Class,vibration analyzer
+0769,0769,VibrationSensorElement,Class,vibration sensor element
+0770,0770,VolumeCapacity,Class,volume capacity
+0771,0771,VortexClassifier,Class,vortex classifier
+0772,0772,WasteGasBurner,Class,waste gas burner
+0773,0773,WastewaterStoragePipe,Class,wastewater storage pipe
+0774,0774,Water,Class+NamedIndividual,water
+0775,0775,WaterGlycolMixture,Class+NamedIndividual,water glycol mixture
+0777,0777,WaterServiceConnection,Class,water service connection
+0778,0778,WaterTrailer,Class,water trailer
+0780,0780,WatermainSegment,Class,watermain segment
+0781,0781,WeatherMonitoringStation,Class,weather monitoring station
+0782,0782,WeightScale,Class,weight scale
+0783,0783,WeightSensing,Class,weight sensing
+0784,0784,Weir,Class,weir
+0785,0785,WeldingMachine,Class,welding machine
+0786,0786,Well,Class,well
+0787,0787,Winch,Class,winch
+0788,0788,Windsock,Class,windsock
+0789,0789,WirelessReceiver,Class,wireless receiver
+0790,0790,WirelessTransceiver,Class,wireless transceiver
+0791,0791,RadioTransmitter,Class,radio transmitter
+0792,0792,Work,Class,work
+0793,0793,WorkOrderSpecification,Class,work order specification
+0794,0794,WorkSpecification,Class,work specification
+0795,0795,WeldingReceptacle,Class,welding receptacle
+0796,0796,FirstAidEquipment,Class,First Aid Equipment
+0797,0797,NeutralGroundingResistor,Class,neutral grounding resistor
+0798,0798,BuildingServiceSystemComponent,Class,Building Service System Component
+0799,0799,OfficeOrAdminEquipment,Class,Office or Admin Equipment
+0800,0800,FireStandpipe,Class,fire standpipe
+0801,0801,Ignitor,Class,ignitor
+0802,0802,LinearHeatDetectionElement,Class,linear heat detection element
+0803,0803,VentilationSystemComponent,Class,Ventilation System Component
+0804,0804,SolidsDisposalBin,Class,solids disposal bin
+0805,0805,LiftingDeviceSling,Class,lifting device sling
+0806,0806,Wire-ropeSling,Class,wire-rope sling
+0807,0807,MetalMeshSling,Class,metal mesh sling
+0808,0808,SyntheticWebSling,Class,synthetic web sling
+0809,0809,SteelChainSling,Class,steel chain sling
+0810,0810,NaturalOrSyntheticFiberRopeSling,Class,natural or synthetic fiber rope sling
+0811,0811,WaterTreatmentFacilityIntakeStructure,Class,water treatment facility intake structure
+0812,0812,SpecializedUVSystemComponent,Class,Specialized UV System Component
+0813,0813,EmergencyLight,Class,emergency light
+0814,0814,MotorDrive,Class,motor drive
+0817,0817,DensityMeter,Class,density meter
+0818,0818,WatercourseErosionStructure,Class,watercourse erosion structure
+0819,0819,Analyzer,Class,Analyzer
+0820,0820,FireAndLife-SafetySystemComponent,Class,Fire And Life-Safety System Component
+0821,0821,VacuumPump,Class,vacuum pump
+0822,0822,Inverter,Class,inverter
+0823,0823,FireDepartmentConnection,Class,fire department connection
+0824,0824,isPlumbed,DatatypeProperty,is plumbed
+0825,0825,eidfAssetRecordDataProperty,DatatypeProperty,eidf asset record data property
+0826,0826,eidfChangeToPhysicalAsset,DatatypeProperty,eidf change to physical asset
+0827,0827,eidfHasAssetJSON-LDData,DatatypeProperty,eidf has asset JSON-LD data
+0828,0828,eidfHasBoilerEnergySource,DatatypeProperty,eidf has boiler energy source
+0829,0829,eidfHasBoilerProcessMedium,DatatypeProperty,eidf has boiler process medium
+0830,0830,eidfHasEntityName,DatatypeProperty,eidf has entity name
+0831,0831,eidfHasEntityNumber,DatatypeProperty,eidf has entity number
+0832,0832,eidfHasParentEntityNumber,DatatypeProperty,eidf has parent entity number
+0833,0833,eidfUsesBearingLubricantType,DatatypeProperty,eidf uses bearing lubricant type
+0834,0834,hasNEMAEnclosureType,DatatypeProperty,has NEMA enclosure type
+0835,0835,hasNEMAFrameType,DatatypeProperty,has NEMA frame type
+0836,0836,hasAssetStatus,DatatypeProperty,has asset status
+0837,0837,hasBoilerServiceType,DatatypeProperty,has boiler service type
+0838,0838,hasContentText,DatatypeProperty,has content text
+0839,0839,hasCreationTime,DatatypeProperty,has creation time
+0840,0840,hasDeaerator,DatatypeProperty,has deaerator
+0841,0841,hasDocumentURL,DatatypeProperty,has document URL
+0842,0842,hasIntentDescription,DatatypeProperty,has intent description
+0843,0843,hasInterpretationText,DatatypeProperty,has interpretation text
+0844,0844,hasName,DatatypeProperty,has name
+0845,0845,hasNumericValue,DatatypeProperty,has numeric value
+0846,0846,hasOperationalState,DatatypeProperty,has operational state
+0847,0847,hasPresentPropertyIndicatedByLiteralValue,DatatypeProperty,has present property indicated by literal value
+0848,0848,hasPublicationDate,DatatypeProperty,has publication date
+0849,0849,hasRecordDataValue,DatatypeProperty,has record data value
+0850,0850,hasRevisionDate,DatatypeProperty,has revision date
+0851,0851,hasScopeDescription,DatatypeProperty,has scope description
+0852,0852,hasSealedOrShieldedBearing,DatatypeProperty,has sealed or shielded bearing
+0853,0853,hasSummary,DatatypeProperty,has summary
+0854,0854,includesWorkInstructionText,DatatypeProperty,includes work instruction text
+0855,0855,isAboveGround,DatatypeProperty,is above ground
+0856,0856,isActuatedValve,DatatypeProperty,is actuated valve
+0857,0857,isControlledValve,DatatypeProperty,is controlled valve
+0858,0858,isDesignatedBy,DatatypeProperty,is designated by
+0859,0859,isInstalledUnderground,DatatypeProperty,is installed underground
+0860,0860,isLatestVersion,DatatypeProperty,is latest version
+0861,0861,isManuallyPowered,DatatypeProperty,is manually powered
+0862,0862,isPortable,DatatypeProperty,is portable
+0863,0863,isPowered,DatatypeProperty,is powered
+0864,0864,isStationary,DatatypeProperty,is stationary
+0865,0865,isSubjectOfNote,DatatypeProperty,is subject of note
+0866,0866,isUnderground,DatatypeProperty,is underground
+0867,0867,usesBearingLubricantType,DatatypeProperty,uses bearing lubricant type
+0868,0868,contains,ObjectProperty,contains
+0869,0869,created,ObjectProperty,created
+0870,0870,fullyGrounds,ObjectProperty,fully grounds
+0872,0872,hasBoilerHeatingSurfaceArea,ObjectProperty,has boiler heating surface area
+0873,0873,hasContentPart,ObjectProperty,has content part
+0874,0874,hasEarlierVersion,ObjectProperty,has earlier version
+0875,0875,hasLaterVersion,ObjectProperty,has later version
+0876,0876,hasMaxHoldingCapacity,ObjectProperty,has max holding capacity
+0877,0877,hasMaxMediumTemperature,ObjectProperty,has max medium temperature
+0878,0878,hasMaxOperatingPressure,ObjectProperty,has max operating pressure
+0879,0879,hasNextVersion,ObjectProperty,has next version
+0880,0880,hasNominalInputVoltage,ObjectProperty,has nominal input voltage
+0881,0881,hasPart,ObjectProperty,has part
+0882,0882,hasPhysicalPart,ObjectProperty,has physical part
+0883,0883,hasPresentMeasureOfProperty,ObjectProperty,has present measure of property
+0884,0884,hasPresentProperty,ObjectProperty,has present property
+0885,0885,hasPresentRelation,ObjectProperty,has present relation
+0886,0886,hasPreviousVersion,ObjectProperty,has previous version
+0887,0887,hasProcessMedium,ObjectProperty,has process medium
+0888,0888,hasProperty,ObjectProperty,has property
+0889,0889,hasPublisher,ObjectProperty,has publisher
+0890,0890,hasRatedOutputPower,ObjectProperty,has rated output power
+0891,0891,hasSpecification,ObjectProperty,has specification
+0892,0892,hasSubjectType,ObjectProperty,has subject type
+0893,0893,hasSubsystem,ObjectProperty,has subsystem
+0894,0894,hasUnitOfMeasure,ObjectProperty,has unit of measure
+0895,0895,includesContent,ObjectProperty,includes content
+0896,0896,includesContentAbout,ObjectProperty,includes content about
+0897,0897,includesWorkInstructionContent,ObjectProperty,includes work instruction content
+0898,0898,includesWorkerQualificationContent,ObjectProperty,includes worker qualification content
+0899,0899,isADevelopmentOf,ObjectProperty,is a development of
+0900,0900,isCreatedBy,ObjectProperty,is created by
+0901,0901,isDevelopedInto,ObjectProperty,is developed into
+0902,0902,isInAStateOf,ObjectProperty,is in a state of
+0903,0903,isOccupiedBy,ObjectProperty,is occupied by
+0904,0904,isPartOf,ObjectProperty,is part of
+0905,0905,isPartOfContent,ObjectProperty,is part of content
+0906,0906,isPhysicalPartOf,ObjectProperty,is physical part of
+0907,0907,isQuantifiedBy,ObjectProperty,is quantified by
+0908,0908,isSubsystemOf,ObjectProperty,is subsystem of
+0909,0909,occupies,ObjectProperty,occupies
+0910,0910,partiallyGrounds,ObjectProperty,partially grounds
+0911,0911,possessesFunction,ObjectProperty,possesses function
+0912,0912,realizationContingentOn,ObjectProperty,realization contingent on
+0913,0913,references,ObjectProperty,references
+0914,0914,referencesForAdoption,ObjectProperty,references for adoption
+0915,0915,relativeToOnsetOf,ObjectProperty,relative to onset of
+0916,0916,relativeToTerminationOf,ObjectProperty,relative to termination of
+0917,0917,sitsWithin,ObjectProperty,sits within
+0918,0918,theClass,ObjectProperty,the class
+0919,0919,theIndividual,ObjectProperty,the individual
+0920,0920,specifiesTriggerEvent,ObjectProperty,specifies trigger event
+0922,0922,CollectionOfPhyiscalLocations,Class,Collection of Phyiscal Locations
+,Fahrenheit,fahrenheit,NamedIndividual,degF
+,NEMA_ODP,NEMAODP,NamedIndividual,
+,NEMA_TEAO,NEMATEAO,NamedIndividual,
+,NEMA_TEFC,NEMATEFC,NamedIndividual,
+,NEMA_TENV,NEMATENV,NamedIndividual,
+,NEMA_TEWD,NEMATEWD,NamedIndividual,
+,asset_available_state,assetAvailableState,NamedIndividual,available
+,asset_unavailable_state,assetUnavailableState,NamedIndividual,unavailable
+,bar,bar,NamedIndividual,bar
+,category_in_Avantis,categoryInAvantis,AnnotationProperty,
+,category_in_Maximo,categoryInMaximo,AnnotationProperty,
+,celsius,celsius,NamedIndividual,degC
+,cubic_feet,cubicFeet,NamedIndividual,ft^3
+,cubic_metre,cubicMetre,NamedIndividual,m^3
+,horsepower,horsepower,NamedIndividual,hp
+,is_TWONTO_core,isTWONTOCore,AnnotationProperty,
+,is_a_CAT_in_Maximo,isACATInMaximo,AnnotationProperty,
+,is_defined_category,isDefinedCategory,AnnotationProperty,
+,is_defined_class,isDefinedClass,AnnotationProperty,
+,is_defined_subclass,isDefinedSubclass,AnnotationProperty,
+,is_equivalent_to_Avantis_category,isEquivalentToAvantisCategory,AnnotationProperty,
+,is_equivalent_to_Avantis_class,isEquivalentToAvantisClass,AnnotationProperty,
+,is_equivalent_to_tag_code,isEquivalentToTagCode,AnnotationProperty,
+,is_superclass_to_Avantis_category,isSuperclassToAvantisCategory,AnnotationProperty,
+,is_superclass_to_Avantis_class,isSuperclassToAvantisClass,AnnotationProperty,
+,is_superclass_to_tag_code,isSuperclassToTagCode,AnnotationProperty,
+,is_tool,isTool,AnnotationProperty,
+,kelvin,kelvin,NamedIndividual,degK
+,kilo_pascal,kiloPascal,NamedIndividual,kPa
+,kilovolt,kilovolt,NamedIndividual,kV
+,kilovolt-ampere,kilovolt-ampere,NamedIndividual,kVA
+,kilowatt,kilowatt,NamedIndividual,kW
+,litre,litre,NamedIndividual,L
+,megavolt-ampere,megavolt-ampere,NamedIndividual,MVA
+,megawatt,megawatt,NamedIndividual,MW
+,notion_mapping_id,notionMappingId,AnnotationProperty,
+,ontology_dev_note,ontologyDevNote,AnnotationProperty,
+,part_of_discrete_asset,partOfDiscreteAsset,AnnotationProperty,
+,pounds_per_square_inch,poundsPerSquareInch,NamedIndividual,psi
+,square_centimetre,squareCentimetre,NamedIndividual,cm^2
+,square_feet,squareFeet,NamedIndividual,ft^2
+,square_inch,squareInch,NamedIndividual,inch^2
+,square_kilometre,squareKilometre,NamedIndividual,km^2
+,square_metre,squareMetre,NamedIndividual,m^2
+,square_mile,squareMile,NamedIndividual,mile^2
+,volt,volt,NamedIndividual,V
+,volt-ampere,volt-ampere,NamedIndividual,VA
+,watt,watt,NamedIndividual,W
